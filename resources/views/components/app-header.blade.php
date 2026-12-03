@@ -26,7 +26,7 @@ $sliders = '<svg width="%1$d" height="%1$d" viewBox="0 0 24 24" fill="none" stro
 @endphp
 <header class="hdr">
   <div class="hdr-row">
-    <a class="logo" href="{{ route('home') }}" lang="zh-Hans">汉字<span>课堂</span></a>
+    <a class="logo" href="{{ route('home') }}" lang="zh-Hans"><img class="logo-mark" src="/assets/images/logo.jpg" alt="" width="34" height="34" aria-hidden="true">汉字<span>课堂</span></a>
     <nav class="menus" aria-label="Main">
       @foreach ($groups as $key => [$label, $icon, $items, $active])
         <div class="menu menu-{{ $key }}@if(request()->routeIs(...$active)) is-current @endif">
