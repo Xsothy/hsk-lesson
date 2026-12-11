@@ -16,6 +16,20 @@
 <link rel="stylesheet" href="/css/components.css">
 <link rel="stylesheet" href="/css/fx.css">
 @stack('head')
+<!-- Google Analytics (GA4, property "lorsothy.app"); loads only on *.lorsothy.app -->
+<script>
+  (function (id) {
+    if (!/(^|\.)lorsothy\.app$/.test(location.hostname)) return;
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", id);
+  })("G-1Z2KFM55CP");
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
